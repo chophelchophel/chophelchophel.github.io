@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Welcome to Chophel Drukpa's personal website. Explore Bhutanese culture, traditions, spirituality and community activities.">
+<title>Chophel Drukpa | Welcome</title>
+
+<style>
+:root {
+  --maroon: #762b32;
+  --gold: #d9ae55;
+  --cream: #fff9ed;
+  --dark: #292421;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--dark);
+  background: var(--cream);
+  line-height: 1.7;
+}
+
+header {
+  background: var(--maroon);
+  color: white;
+  padding: 16px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 3px solid var(--gold);
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: var(--gold);
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 570px;
+  padding: 90px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  background:
+    linear-gradient(rgba(35,15,15,.72), rgba(35,15,15,.72)),
+    url("https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+}
+
+.hero-content {
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 65px);
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: #321d15;
+  padding: 12px 28px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: white;
+}
+
+section {
+  padding: 75px 8%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-title h2 {
+  color: var(--maroon);
+  font-size: 34px;
+}
+
+.section-title p {
+  color: #777;
+}
+
+.about {
+  max-width: 950px;
+  margin: auto;
+  text-align: center;
+  font-size: 18px;
+}
+
+.about p {
+  margin-bottom: 15px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  padding: 30px 22px;
+  border-radius: 9px;
+  border-bottom: 4px solid var(--gold);
+  box-shadow: 0 4px 15px rgba(0,0,0,.08);
+  text-align: center;
+}
+
+.card .symbol {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  color: var(--maroon);
+  margin-bottom: 12px;
+}
+
+.activities {
+  background: #f3eadb;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform .3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.03);
+}
+
+.quote {
+  background: var(--maroon);
+  color: white;
+  text-align: center;
+  padding: 65px 8%;
+}
+
+.quote h2 {
+  color: var(--gold);
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  margin: 12px 0;
+}
+
+footer {
+  background: #291b1b;
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+  border-top: 3px solid var(--gold);
+}
+
+footer span {
+  color: var(--gold);
+}
+
+@media(max-width: 800px) {
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    background: var(--maroon);
+    flex-direction: column;
+    padding: 20px 7%;
+    gap: 12px;
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero {
+    min-height: 470px;
+  }
+}
+
+@media(max-width: 480px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Chophel Drukpa</div>
+
+  <button class="menu-btn" onclick="toggleMenu()"
+    aria-label="Open navigation menu">☰</button>
+
+  <nav id="navbar">
+    <a href="#home" onclick="closeMenu()">Home</a>
+    <a href="#about" onclick="closeMenu()">About</a>
+    <a href="#culture" onclick="closeMenu()">Culture</a>
+    <a href="#activities" onclick="closeMenu()">Activities</a>
+    <a href="#gallery" onclick="closeMenu()">Gallery</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<div class="hero" id="home">
+  <div class="hero-content">
+    <h1>Welcome to Chophel Drukpa</h1>
+    <p>
+      Celebrating Bhutanese culture, spirituality,
+      traditions and meaningful community activities.
+    </p>
+    <a href="#about" class="btn">Explore More</a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-title">
+    <h2>About Me</h2>
+    <p>A little introduction</p>
+  </div>
+
+  <div class="about">
+    <p>
+      Welcome to my personal website. This platform is
+      created to share knowledge, experiences, interests
+      and meaningful activities.
+    </p>
+    <p>
+      I believe in the importance of education, kindness,
+      service to society, preservation of culture and
+      spiritual values.
+    </p>
+    <p>
+      Through this website, I hope to share useful
+      information, Bhutanese traditions, spiritual
+      activities and positive experiences with everyone.
+    </p>
+  </div>
+</section>
+
+<!-- CULTURE -->
+<section id="culture" class="activities">
+  <div class="section-title">
+    <h2>Bhutanese Culture and Heritage</h2>
+    <p>Preserving our identity and traditions</p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="symbol">🏯</div>
+      <h3>Our Heritage</h3>
+      <p>
+        Learning and sharing the rich history,
+        heritage and traditions of Bhutan.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🙏</div>
+      <h3>Spiritual Values</h3>
+      <p>
+        Promoting compassion, kindness, mindfulness
+        and the values of Buddhism.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🎎</div>
+      <h3>Traditions</h3>
+      <p>
+        Appreciating Bhutanese customs, festivals,
+        arts and cultural practices.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ACTIVITIES -->
+<section id="activities">
+  <div class="section-title">
+    <h2>Activities and Programmes</h2>
+    <p>Sharing meaningful experiences</p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="symbol">📚</div>
+      <h3>Education</h3>
+      <p>
+        Sharing educational resources, learning
+        experiences and school activities.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🪷</div>
+      <h3>Religious Programmes</h3>
+      <p>
+        Sharing information about prayers,
+        religious observances and spiritual gatherings.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🤝</div>
+      <h3>Community Service</h3>
+      <p>
+        Encouraging cooperation, participation,
+        generosity and service to society.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- QUOTE -->
+<div class="quote">
+  <h2>Live with Compassion</h2>
+  <p>
+    "A kind heart, a peaceful mind and a helping hand
+    make the world a better place."
+  </p>
+</div>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="section-title">
+    <h2>Photo Gallery</h2>
+    <p>Moments, memories and experiences</p>
+  </div>
+
+  <div class="gallery-grid">
+    <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80"
+         alt="Bhutanese Himalayan landscape">
+
+    <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=80"
+         alt="Traditional architecture">
+
+    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80"
+         alt="Beautiful mountain scenery">
+
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80"
+         alt="Nature and landscape">
+
+    <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=80"
+         alt="Natural scenery">
+
+    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80"
+         alt="Mountain landscape">
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="activities contact">
+  <div class="section-title">
+    <h2>Contact Me</h2>
+    <p>Stay connected</p>
+  </div>
+
+  <p>Thank you for visiting my website.</p>
+  <p>For enquiries and communication, please get in touch.</p>
+
+  <!-- Replace with your actual email address -->
+  <a href="mailto:YOUR-EMAIL@example.com" class="btn">
+    Send Email
+  </a>
+</section>
+
+<footer>
+  <p>
+    © <span id="year"></span>
+    <span>Chophel Drukpa</span>.
+    All Rights Reserved.
+  </p>
+  <p>Designed with love and respect for Bhutanese culture.</p>
+</footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById("navbar").classList.toggle("active");
+}
+
+function closeMenu() {
+  document.getElementById("navbar").classList.remove("active");
+}
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
+
+How to publish your website
+1. Open your GitHub index.html file.
+2. Select all existing text and delete it.
+3. Copy and paste the complete code above.
+4. Click Commit changes at the top-right.
+5. Open your repository's Settings.
+6. Select Pages from the left menu.
+7. Under Build and deployment, select:
+   - Source: Deploy from a branch
+   - Branch: main
+   - Folder: / (root)
+8. Click Save.
+Important: To use Chopheldrukpa.com, configure your custom domain in GitHub Pages and update your domain's DNS records as required.
+
+I have used sample photographs and an example email address. You can replace them with your own photographs and contact details.
+
+Next step: Would you like me to review your live website after you publish it tomorrow?
+🌐Review my published websiteTap to set up
+
+complete code for chophel drukpa, educator, teaching  activities contact
+Here is a redesigned, complete website for Chophel Drukpa – Educator. It focuses on education, teaching, classroom activities, educational resources and professional contact.
+
+The design uses Bhutanese-inspired maroon, gold and white colours. It is responsive for mobile phones and computers.
+Complete website code – index.html
+Copy everything below and replace the existing content in your GitHub index.html file.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Chophel Drukpa | Educator</title>
+
+<meta name="description" content="Chophel Drukpa, Educator. Explore teaching, learning activities, educational resources and classroom practices.">
+
+<style>
+:root {
+  --maroon: #722d35;
+  --gold: #d7ad55;
+  --cream: #fffaf1;
+  --dark: #292929;
+  --white: #ffffff;
