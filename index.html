@@ -3,271 +3,530 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Welcome to Chophel Drukpa's personal website. Explore Bhutanese culture, traditions, spirituality and community activities.">
+<meta name="description" content="Chophel Drukpa's personal website: history teaching resources to download, Bhutanese culture, traditions, spirituality and community activities.">
+<meta name="theme-color" content="#762b32">
 <title>Chophel Drukpa | Welcome</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Eczar:wght@500;600&family=Mukta:wght@400;600&display=swap">
 
 <style>
 :root {
   --maroon: #762b32;
+  --maroon-deep: #4d1a20;
   --gold: #d9ae55;
   --cream: #fff9ed;
+  --parchment: #f3eadb;
+  --line: #dfd0b6;
   --dark: #292421;
+  --muted: #66574c;
+  --display: Eczar, Georgia, 'Times New Roman', serif;
+  --body: Mukta, 'Segoe UI', system-ui, sans-serif;
+  --gutter: clamp(20px, 6vw, 96px);
+  /* Woven border, drawn from the stepped diamonds of kira cloth */
+  --weave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='28' shape-rendering='crispEdges'%3E%3Cpath fill='%234d1a20' d='M0 0h56v28H0z'/%3E%3Cpath fill='%23d9ae55' d='M0 0h56v2H0zM0 26h56v2H0zM26 5h4v2h4v2h4v2h4v2h4v2h-4v2h-4v2h-4v2h-4v2h-4v-2h-4v-2h-4v-2h-4v-2h-4v-2h4v-2h4V9h4V7h4z'/%3E%3Cpath fill='%23762b32' d='M26 9h4v2h4v2h4v2h-4v2h-4v2h-4v-2h-4v-2h-4v-2h4v-2h4z'/%3E%3Cpath fill='%23fff9ed' d='M26 13h4v2h-4zM0 11h2v2h2v2H2v2H0zM54 11h2v6h-2v-2h-2v-2h2z'/%3E%3C/svg%3E");
 }
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+html {
   scroll-behavior: smooth;
+  scroll-padding-top: 66px;
 }
 
 body {
-  font-family: Georgia, 'Times New Roman', serif;
+  font: 400 18px/1.65 var(--body);
   color: var(--dark);
   background: var(--cream);
-  line-height: 1.7;
 }
 
+::selection {
+  background: var(--gold);
+  color: var(--maroon-deep);
+}
+
+a {
+  color: var(--maroon);
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 3px solid #1f6a6c;
+  outline-offset: 3px;
+}
+
+header :focus-visible,
+.hero :focus-visible {
+  outline-color: white;
+}
+
+h1, h2, h3 {
+  font-family: var(--display);
+  font-weight: 600;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+h2 {
+  color: var(--maroon);
+  font-size: clamp(32px, 4.2vw, 48px);
+  letter-spacing: -.015em;
+}
+
+h3 {
+  color: var(--maroon);
+  font-size: 24px;
+}
+
+.weave {
+  height: 28px;
+  background: var(--weave) center / 56px 28px repeat-x;
+}
+
+/* Header */
 header {
-  background: var(--maroon);
-  color: white;
-  padding: 16px 7%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
   position: sticky;
   top: 0;
   z-index: 100;
-  border-bottom: 3px solid var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 66px;
+  padding: 0 var(--gutter);
+  background: var(--maroon);
 }
 
 .logo {
-  font-size: 25px;
-  font-weight: bold;
+  font: 600 26px/1 var(--display);
   color: var(--gold);
+  text-decoration: none;
 }
 
 nav {
   display: flex;
-  gap: 22px;
+  gap: 26px;
 }
 
 nav a {
-  text-decoration: none;
+  padding: 8px 0;
   color: white;
-  font-size: 15px;
+  font-size: 17px;
+  text-decoration: none;
 }
 
 nav a:hover {
   color: var(--gold);
+  text-decoration: underline;
 }
 
 .menu-btn {
   display: none;
+  width: 44px;
+  height: 44px;
+  margin-right: -10px;
   background: none;
-  border: none;
+  border: 0;
   color: white;
-  font-size: 28px;
   cursor: pointer;
 }
 
+/* Home */
 .hero {
-  min-height: 570px;
-  padding: 90px 8%;
+  min-height: min(680px, calc(100svh - 94px));
+  padding: 72px var(--gutter);
   display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
+  align-items: flex-end;
   color: white;
   background:
-    linear-gradient(rgba(35,15,15,.72), rgba(35,15,15,.72)),
-    url("https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1800&q=85")
-    center/cover;
-}
-
-.hero-content {
-  max-width: 800px;
+    linear-gradient(to top, rgba(45,14,18,.9), rgba(45,14,18,.55) 55%, rgba(45,14,18,.2)),
+    var(--maroon-deep) url("https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1800&q=85") center / cover;
 }
 
 .hero h1 {
-  font-size: clamp(38px, 7vw, 65px);
-  color: var(--gold);
-  margin-bottom: 15px;
+  max-width: 12ch;
+  font-size: clamp(44px, 8vw, 92px);
+  line-height: 1;
+  letter-spacing: -.025em;
 }
 
 .hero p {
-  font-size: 20px;
-  margin-bottom: 30px;
+  max-width: 46ch;
+  margin: 22px 0 32px;
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 28px;
+}
+
+.actions a:not(.btn) {
+  padding: 10px 0;
+  color: white;
 }
 
 .btn {
   display: inline-block;
+  padding: 12px 26px;
+  border-radius: 4px;
   background: var(--gold);
   color: #321d15;
-  padding: 12px 28px;
+  font-weight: 600;
   text-decoration: none;
-  border-radius: 5px;
-  font-weight: bold;
+  transition: background .2s;
 }
 
 .btn:hover {
-  background: white;
+  background: #f0cd80;
 }
 
+/* Sections */
 section {
-  padding: 75px 8%;
+  padding: clamp(64px, 9vw, 120px) var(--gutter);
 }
 
-.section-title {
-  text-align: center;
-  margin-bottom: 35px;
+.tinted {
+  background: var(--parchment);
 }
 
-.section-title h2 {
-  color: var(--maroon);
-  font-size: 34px;
-}
-
-.section-title p {
-  color: #777;
-}
-
-.about {
-  max-width: 950px;
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 32px clamp(32px, 6vw, 96px);
+  max-width: 1240px;
   margin: auto;
-  text-align: center;
-  font-size: 18px;
 }
 
-.about p {
-  margin-bottom: 15px;
+.lede {
+  margin-top: 12px;
+  color: var(--muted);
 }
 
-.cards {
+.prose p {
+  max-width: 62ch;
+}
+
+.prose p + p {
+  margin-top: 18px;
+}
+
+.prose p:first-child {
+  font: 500 clamp(23px, 2.4vw, 29px)/1.4 var(--display);
+  color: var(--maroon);
+}
+
+.topics > div {
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+}
+
+.topics > div:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.topics p {
+  max-width: 58ch;
+  margin-top: 6px;
+}
+
+.topics a {
+  display: inline-block;
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.trio {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-  max-width: 1150px;
+  gap: 32px clamp(28px, 4vw, 64px);
+  max-width: 1240px;
+  margin: 44px auto 0;
+}
+
+.trio p {
+  margin-top: 8px;
+}
+
+.wide {
+  max-width: 1240px;
   margin: auto;
 }
 
-.card {
+/* Resources */
+.finder {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 20px;
+  margin-top: 32px;
+}
+
+.finder[hidden] {
+  display: none;
+}
+
+.finder input {
+  flex: 1 1 280px;
+  max-width: 440px;
+  min-height: 48px;
+  padding: 0 16px;
+  border: 1px solid #8f7b68;
+  border-radius: 4px;
   background: white;
-  padding: 30px 22px;
-  border-radius: 9px;
-  border-bottom: 4px solid var(--gold);
-  box-shadow: 0 4px 15px rgba(0,0,0,.08);
-  text-align: center;
+  color: var(--dark);
+  caret-color: var(--maroon);
+  font: inherit;
 }
 
-.card .symbol {
-  font-size: 38px;
-  margin-bottom: 12px;
+.finder input::placeholder {
+  color: var(--muted);
+  opacity: 1;
 }
 
-.card h3 {
+.classes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.classes button {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid #8f7b68;
+  border-radius: 4px;
+  background: none;
+  color: var(--dark);
+  font: inherit;
+  cursor: pointer;
+}
+
+.classes button:hover {
+  border-color: var(--maroon);
   color: var(--maroon);
-  margin-bottom: 12px;
 }
 
-.activities {
-  background: #f3eadb;
+.classes button[aria-pressed="true"] {
+  border-color: var(--maroon);
+  background: var(--maroon);
+  color: white;
 }
 
-.gallery-grid {
+.count {
+  margin-top: 14px;
+  color: var(--muted);
+}
+
+.resource-group {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: minmax(0, 3fr) minmax(0, 8fr);
+  gap: 16px clamp(28px, 5vw, 72px);
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 2px solid var(--maroon);
+}
+
+.group-head {
+  position: sticky;
+  top: 90px;
+  align-self: start;
+}
+
+.group-note {
+  margin-top: 8px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.file-list {
+  list-style: none;
+}
+
+.file-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.file-list li:first-child {
+  padding-top: 0;
+}
+
+.resource-group[hidden],
+.file-list li[hidden] {
+  display: none;
+}
+
+.file-title,
+.file-meta {
+  display: block;
+}
+
+.file-title {
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.file-meta {
+  color: var(--muted);
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+.file-actions {
+  display: flex;
+  align-items: center;
   gap: 18px;
-  max-width: 1100px;
-  margin: auto;
+  flex-shrink: 0;
 }
 
-.gallery-grid img {
-  width: 100%;
-  height: 240px;
-  object-fit: cover;
-  border-radius: 8px;
-  transition: transform .3s;
+.file-actions a:not(.download) {
+  padding: 8px 0;
 }
 
-.gallery-grid img:hover {
-  transform: scale(1.03);
+.download {
+  display: inline-block;
+  padding: 7px 16px;
+  border: 1px solid var(--maroon);
+  border-radius: 4px;
+  color: var(--maroon);
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background .2s, color .2s;
 }
 
+.download:hover {
+  background: var(--maroon);
+  color: white;
+}
+
+/* Quote */
 .quote {
+  padding: clamp(64px, 9vw, 112px) var(--gutter);
   background: var(--maroon);
   color: white;
   text-align: center;
-  padding: 65px 8%;
 }
 
 .quote h2 {
   color: var(--gold);
-  font-size: 30px;
-  margin-bottom: 15px;
 }
 
-.contact {
-  text-align: center;
+.quote p {
+  max-width: 34ch;
+  margin: 18px auto 0;
+  font: 500 clamp(22px, 2.6vw, 30px)/1.4 var(--display);
+  text-wrap: balance;
 }
 
-.contact p {
-  margin: 12px 0;
+/* Gallery: each column is as wide as its photo's shape, so nothing is cropped */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 547fr 409fr 401fr;
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.gallery-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.gallery-grid .download {
+  margin-top: 14px;
+}
+
+.contact .btn {
+  margin-top: 24px;
 }
 
 footer {
+  padding: 36px var(--gutter);
   background: #291b1b;
-  color: white;
+  color: #eadfce;
   text-align: center;
-  padding: 25px 10px;
-  border-top: 3px solid var(--gold);
 }
 
-footer span {
-  color: var(--gold);
+@media (prefers-reduced-motion: no-preference) {
+  .hero + .weave {
+    animation: weave 1.4s cubic-bezier(.16, 1, .3, 1);
+  }
+
+  @keyframes weave {
+    from { clip-path: inset(0 100% 0 0); }
+    to { clip-path: inset(0); }
+  }
 }
 
-@media(max-width: 800px) {
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media (max-width: 900px) {
   .menu-btn {
-    display: block;
+    display: grid;
+    place-items: center;
   }
 
   nav {
     display: none;
     position: absolute;
-    top: 65px;
+    top: 100%;
     left: 0;
     width: 100%;
+    padding: 8px var(--gutter) 20px;
     background: var(--maroon);
     flex-direction: column;
-    padding: 20px 7%;
-    gap: 12px;
+    gap: 0;
   }
 
   nav.active {
     display: flex;
   }
 
-  .cards {
-    grid-template-columns: 1fr;
+  .split,
+  .trio,
+  .resource-group {
+    grid-template-columns: minmax(0, 1fr);
   }
 
-  .gallery-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .hero {
-    min-height: 470px;
+  .group-head {
+    position: static;
   }
 }
 
-@media(max-width: 480px) {
+@media (max-width: 600px) {
   .gallery-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
   }
 
-  section {
-    padding: 55px 6%;
+  .file-list li {
+    gap: 16px;
+    padding: 14px 0;
+  }
+
+  .file-actions {
+    flex-direction: column-reverse;
+    gap: 2px;
+  }
+
+  .download {
+    padding: 9px 14px;
   }
 }
 </style>
@@ -276,138 +535,501 @@ footer span {
 <body>
 
 <header>
-  <div class="logo">Chophel Drukpa</div>
+  <a class="logo" href="#home">Chophel Drukpa</a>
 
-  <button class="menu-btn" onclick="toggleMenu()"
-    aria-label="Open navigation menu">☰</button>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navbar">
+    <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 7h20M3 13h20M3 19h20"/></svg>
+  </button>
 
-  <nav id="navbar">
-    <a href="#home" onclick="closeMenu()">Home</a>
-    <a href="#about" onclick="closeMenu()">About</a>
-    <a href="#culture" onclick="closeMenu()">Culture</a>
-    <a href="#activities" onclick="closeMenu()">Activities</a>
-    <a href="#gallery" onclick="closeMenu()">Gallery</a>
-    <a href="#contact" onclick="closeMenu()">Contact</a>
+  <nav id="navbar" aria-label="Main">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#culture">Culture</a>
+    <a href="#activities">Activities</a>
+    <a href="#resources">Resources</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
   </nav>
 </header>
 
+<main>
+
 <!-- HOME -->
 <div class="hero" id="home">
-  <div class="hero-content">
+  <div>
     <h1>Welcome to Chophel Drukpa</h1>
     <p>
       Celebrating Bhutanese culture, spirituality,
       traditions and meaningful community activities.
     </p>
-    <a href="#about" class="btn">Explore More</a>
+    <div class="actions">
+      <a href="#resources" class="btn">Browse teaching resources</a>
+      <a href="#about">About me</a>
+    </div>
   </div>
 </div>
+<div class="weave"></div>
 
 <!-- ABOUT -->
 <section id="about">
-  <div class="section-title">
-    <h2>About Me</h2>
-    <p>A little introduction</p>
-  </div>
-
-  <div class="about">
-    <p>
-      Welcome to my personal website. This platform is
-      created to share knowledge, experiences, interests
-      and meaningful activities.
-    </p>
-    <p>
-      I believe in the importance of education, kindness,
-      service to society, preservation of culture and
-      spiritual values.
-    </p>
-    <p>
-      Through this website, I hope to share useful
-      information, Bhutanese traditions, spiritual
-      activities and positive experiences with everyone.
-    </p>
+  <div class="split">
+    <div>
+      <h2>About Me</h2>
+      <p class="lede">A little introduction</p>
+    </div>
+    <div class="prose">
+      <p>
+        Welcome to my personal website. This platform is
+        created to share knowledge, experiences, interests
+        and meaningful activities.
+      </p>
+      <p>
+        I believe in the importance of education, kindness,
+        service to society, preservation of culture and
+        spiritual values.
+      </p>
+      <p>
+        Through this website, I hope to share useful
+        information, Bhutanese traditions, spiritual
+        activities and positive experiences with everyone.
+      </p>
+    </div>
   </div>
 </section>
 
 <!-- CULTURE -->
-<section id="culture" class="activities">
-  <div class="section-title">
+<section id="culture" class="tinted">
+  <div class="wide">
     <h2>Bhutanese Culture and Heritage</h2>
-    <p>Preserving our identity and traditions</p>
+    <p class="lede">Preserving our identity and traditions</p>
   </div>
-
-  <div class="cards">
-
-    <div class="card">
-      <div class="symbol">🏯</div>
+  <div class="trio">
+    <div>
       <h3>Our Heritage</h3>
       <p>
         Learning and sharing the rich history,
         heritage and traditions of Bhutan.
       </p>
     </div>
-
-    <div class="card">
-      <div class="symbol">🙏</div>
+    <div>
       <h3>Spiritual Values</h3>
       <p>
         Promoting compassion, kindness, mindfulness
         and the values of Buddhism.
       </p>
     </div>
-
-    <div class="card">
-      <div class="symbol">🎎</div>
+    <div>
       <h3>Traditions</h3>
       <p>
         Appreciating Bhutanese customs, festivals,
         arts and cultural practices.
       </p>
     </div>
-
   </div>
 </section>
 
 <!-- ACTIVITIES -->
 <section id="activities">
-  <div class="section-title">
-    <h2>Activities and Programmes</h2>
-    <p>Sharing meaningful experiences</p>
+  <div class="split">
+    <div>
+      <h2>Activities and Programmes</h2>
+      <p class="lede">Sharing meaningful experiences</p>
+    </div>
+    <div class="topics">
+      <div>
+        <h3>Education</h3>
+        <p>
+          Sharing educational resources, learning
+          experiences and school activities.
+        </p>
+        <a href="#resources">Browse teaching resources</a>
+      </div>
+      <div>
+        <h3>Religious Programmes</h3>
+        <p>
+          Sharing information about prayers,
+          religious observances and spiritual gatherings.
+        </p>
+      </div>
+      <div>
+        <h3>Community Service</h3>
+        <p>
+          Encouraging cooperation, participation,
+          generosity and service to society.
+        </p>
+      </div>
+    </div>
   </div>
+</section>
 
-  <div class="cards">
+<!-- RESOURCES -->
+<section id="resources" class="tinted">
+  <div class="wide">
+    <h2>Teaching Resources</h2>
+    <p class="lede">Free to view and download</p>
 
-    <div class="card">
-      <div class="symbol">📚</div>
-      <h3>Education</h3>
-      <p>
-        Sharing educational resources, learning
-        experiences and school activities.
-      </p>
+    <div class="finder" hidden>
+      <input type="search" id="find" placeholder="Search by topic, such as Zhabdrung" aria-label="Search resources">
+      <div class="classes" role="group" aria-label="Show resources for">
+        <button type="button" data-class="" aria-pressed="true">All</button>
+        <button type="button" data-class="Class 8" aria-pressed="false">Class 8</button>
+        <button type="button" data-class="Class 9" aria-pressed="false">Class 9</button>
+        <button type="button" data-class="Class 10" aria-pressed="false">Class 10</button>
+      </div>
+    </div>
+    <p class="count" role="status"></p>
+
+    <div class="resource-group">
+      <div class="group-head">
+        <h3>Bhutan History and Civics</h3>
+        <p class="group-note">Revision questions, class tests and an examination paper</p>
+      </div>
+      <ul class="file-list">
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter One: early beliefs, Bon and Buddhism</span>
+            <span class="file-meta">Word · 35 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/chapter-1-early-religions-revision.docx" download class="download" aria-label="Download Chapter One: early beliefs, Bon and Buddhism">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter One: Guru Rinpoche's visits, with answers</span>
+            <span class="file-meta">Class 8 · Word · 37 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/class-8-chapter-1-guru-rinpoche-revision.docx" download class="download" aria-label="Download Chapter One: Guru Rinpoche&#x27;s visits, with answers">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter Two: Zhabdrung Ngawang Namgyal</span>
+            <span class="file-meta">Class 8 · Word · 37 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/class-8-chapter-2-zhabdrung-revision.docx" download class="download" aria-label="Download Chapter Two: Zhabdrung Ngawang Namgyal">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter Three: Dzongs of Bhutan</span>
+            <span class="file-meta">Word · 425 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/chapter-3-dzongs-revision.docx" download class="download" aria-label="Download Chapter Three: Dzongs of Bhutan">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter Three: Dzongs of Bhutan, class test</span>
+            <span class="file-meta">PDF · 81 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/chapter-3-dzongs-class-test.pdf" target="_blank" rel="noopener" aria-label="View Chapter Three: Dzongs of Bhutan, class test">View</a>
+            <a href="documents/bhutan-history/chapter-3-dzongs-class-test.pdf" download class="download" aria-label="Download Chapter Three: Dzongs of Bhutan, class test">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter Four: Jigme Namgyal</span>
+            <span class="file-meta">Class 8 · Word · 78 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/class-8-chapter-4-jigme-namgyal-revision.docx" download class="download" aria-label="Download Chapter Four: Jigme Namgyal">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter Four: Jigme Namgyal, class test</span>
+            <span class="file-meta">Class 8 · Word · 16 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/class-8-chapter-4-jigme-namgyal-class-test.docx" download class="download" aria-label="Download Chapter Four: Jigme Namgyal, class test">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Last chapter: good citizenship</span>
+            <span class="file-meta">Word · 43 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/last-chapter-good-citizenship-revision.docx" download class="download" aria-label="Download Last chapter: good citizenship">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">CE 2024 question paper</span>
+            <span class="file-meta">Class 8 · Word · 109 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/class-8-ce-2024-question-paper.docx" download class="download" aria-label="Download CE 2024 question paper">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter Four: Bhutan and British India</span>
+            <span class="file-meta">Word · 24 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/chapter-4-bhutan-and-british-india.docx" download class="download" aria-label="Download Chapter Four: Bhutan and British India">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter Five: Gongsa Ugyen Wangchuck</span>
+            <span class="file-meta">Class 9 · Word · 32 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/class-9-chapter-5-ugyen-wangchuck.docx" download class="download" aria-label="Download Chapter Five: Gongsa Ugyen Wangchuck">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter One: the Fourth Druk Gyalpo, Jigme Singye Wangchuck</span>
+            <span class="file-meta">Word · 36 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/chapter-1-fourth-druk-gyalpo.docx" download class="download" aria-label="Download Chapter One: the Fourth Druk Gyalpo, Jigme Singye Wangchuck">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter Two: the Fifth Druk Gyalpo, Jigme Khesar Namgyel Wangchuck</span>
+            <span class="file-meta">Word · 44 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/chapter-2-fifth-druk-gyalpo.docx" download class="download" aria-label="Download Chapter Two: the Fifth Druk Gyalpo, Jigme Khesar Namgyel Wangchuck">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter Two: reforms of the Druk Gyalpo</span>
+            <span class="file-meta">Class 10 · Word · 26 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/class-10-chapter-2-reforms-revision.docx" download class="download" aria-label="Download Chapter Two: reforms of the Druk Gyalpo">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter Three: law and the legacy of Zhabdrung, class test</span>
+            <span class="file-meta">Class 10 · Word · 38 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/class-10-chapter-3-zhabdrung-legacy-class-test.docx" download class="download" aria-label="Download Chapter Three: law and the legacy of Zhabdrung, class test">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter Five: the Constitution of Bhutan</span>
+            <span class="file-meta">Class 10 · Word · 30 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/class-10-chapter-5-constitution-revision.docx" download class="download" aria-label="Download Chapter Five: the Constitution of Bhutan">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter Five: heritage, environment and monarchy, written questions</span>
+            <span class="file-meta">Class 10 · Word · 57 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/class-10-chapter-5-heritage-and-monarchy-questions.docx" download class="download" aria-label="Download Chapter Five: heritage, environment and monarchy, written questions">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter Six: civil society</span>
+            <span class="file-meta">Class 10 · Word · 27 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/class-10-chapter-6-civil-society.docx" download class="download" aria-label="Download Chapter Six: civil society">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">State and government, class test</span>
+            <span class="file-meta">Class 10 · Word · 24 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/bhutan-history/class-10-state-and-government-class-test.docx" download class="download" aria-label="Download State and government, class test">Download</a>
+          </div>
+        </li>
+      </ul>
     </div>
 
-    <div class="card">
-      <div class="symbol">🪷</div>
-      <h3>Religious Programmes</h3>
-      <p>
-        Sharing information about prayers,
-        religious observances and spiritual gatherings.
-      </p>
+    <div class="resource-group">
+      <div class="group-head">
+        <h3>World History</h3>
+        <p class="group-note">Revision questions and class tests</p>
+      </div>
+      <ul class="file-list">
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter One: sources and writing history</span>
+            <span class="file-meta">Word · 847 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/world-history/chapter-1-writing-history-revision.docx" download class="download" aria-label="Download Chapter One: sources and writing history">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter One: sources and writing history, class test</span>
+            <span class="file-meta">PDF · 76 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/world-history/chapter-1-writing-history-class-test.pdf" target="_blank" rel="noopener" aria-label="View Chapter One: sources and writing history, class test">View</a>
+            <a href="documents/world-history/chapter-1-writing-history-class-test.pdf" download class="download" aria-label="Download Chapter One: sources and writing history, class test">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter Two: the Stone Age</span>
+            <span class="file-meta">Word · 77 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/world-history/chapter-2-stone-age-revision.docx" download class="download" aria-label="Download Chapter Two: the Stone Age">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Chapter Three: forms of government, with answers</span>
+            <span class="file-meta">Class 8 · Word · 80 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/world-history/class-8-chapter-3-forms-of-government.docx" download class="download" aria-label="Download Chapter Three: forms of government, with answers">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Last chapter: world religions</span>
+            <span class="file-meta">Class 8 · Word · 188 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/world-history/class-8-last-chapter-world-religions.docx" download class="download" aria-label="Download Last chapter: world religions">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Indus Valley Civilization</span>
+            <span class="file-meta">Class 10 · Word · 85 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/world-history/class-10-indus-valley-civilization.docx" download class="download" aria-label="Download Indus Valley Civilization">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Historiography and oral history</span>
+            <span class="file-meta">Class 10 · Word · 90 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/world-history/class-10-historiography-revision.docx" download class="download" aria-label="Download Historiography and oral history">Download</a>
+          </div>
+        </li>
+      </ul>
     </div>
 
-    <div class="card">
-      <div class="symbol">🤝</div>
-      <h3>Community Service</h3>
-      <p>
-        Encouraging cooperation, participation,
-        generosity and service to society.
-      </p>
+    <div class="resource-group">
+      <div class="group-head">
+        <h3>Project Work and Assessment</h3>
+        <p class="group-note">Presentations for history teachers and students</p>
+      </div>
+      <ul class="file-list">
+        <li>
+          <div class="file-info">
+            <span class="file-title">Assessment in History, Classes VII to X</span>
+            <span class="file-meta">PowerPoint · 129 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/project-work/history-assessment.pptx" download class="download" aria-label="Download Assessment in History, Classes VII to X">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Research project work</span>
+            <span class="file-meta">PowerPoint · 245 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/project-work/research-project.pptx" download class="download" aria-label="Download Research project work">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Planning and recording oral history</span>
+            <span class="file-meta">PowerPoint · 341 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/project-work/oral-history.pptx" download class="download" aria-label="Download Planning and recording oral history">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Historical memoir and History Day</span>
+            <span class="file-meta">PowerPoint · 12.6 MB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/project-work/historical-memoir-and-history-day.pptx" download class="download" aria-label="Download Historical memoir and History Day">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">History museum</span>
+            <span class="file-meta">PowerPoint · 183 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/project-work/history-museum.pptx" download class="download" aria-label="Download History museum">Download</a>
+          </div>
+        </li>
+      </ul>
     </div>
 
+    <div class="resource-group">
+      <div class="group-head">
+        <h3>Nyendro Practice</h3>
+        <p class="group-note">Prayer and practice guides</p>
+      </div>
+      <ul class="file-list">
+        <li>
+          <div class="file-info">
+            <span class="file-title">Explanation on Northern Treasure Preliminary Practice</span>
+            <span class="file-meta">PDF · 2.7 MB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/nyendro-practice/northern-treasure-preliminary-practice.pdf" target="_blank" rel="noopener" aria-label="View Explanation on Northern Treasure Preliminary Practice">View</a>
+            <a href="documents/nyendro-practice/northern-treasure-preliminary-practice.pdf" download class="download" aria-label="Download Explanation on Northern Treasure Preliminary Practice">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Order of practice: first day and morning prayer</span>
+            <span class="file-meta">PDF · 129 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/nyendro-practice/starting-and-morning-prayer-order.pdf" target="_blank" rel="noopener" aria-label="View Order of practice: first day and morning prayer">View</a>
+            <a href="documents/nyendro-practice/starting-and-morning-prayer-order.pdf" download class="download" aria-label="Download Order of practice: first day and morning prayer">Download</a>
+          </div>
+        </li>
+        <li>
+          <div class="file-info">
+            <span class="file-title">Order of practice: Chak and Chapdro</span>
+            <span class="file-meta">PDF · 104 KB</span>
+          </div>
+          <div class="file-actions">
+            <a href="documents/nyendro-practice/chak-and-chapdro-order.pdf" target="_blank" rel="noopener" aria-label="View Order of practice: Chak and Chapdro">View</a>
+            <a href="documents/nyendro-practice/chak-and-chapdro-order.pdf" download class="download" aria-label="Download Order of practice: Chak and Chapdro">Download</a>
+          </div>
+        </li>
+      </ul>
+    </div>
   </div>
 </section>
 
 <!-- QUOTE -->
+<div class="weave"></div>
 <div class="quote">
   <h2>Live with Compassion</h2>
   <p>
@@ -415,122 +1037,120 @@ footer span {
     make the world a better place."
   </p>
 </div>
+<div class="weave"></div>
 
 <!-- GALLERY -->
 <section id="gallery">
-  <div class="section-title">
+  <div class="wide">
     <h2>Photo Gallery</h2>
-    <p>Moments, memories and experiences</p>
-  </div>
+    <p class="lede">Moments, memories and experiences</p>
 
-  <div class="gallery-grid">
-    <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80"
-         alt="Bhutanese Himalayan landscape">
+    <div class="gallery-grid">
+      <figure>
+        <img src="assets/images/ceremonial-throne.jpeg" alt="Buddhist teacher in golden robes and a ceremonial crown, seated on a carved throne" width="547" height="561" loading="lazy">
+        <a href="assets/images/ceremonial-throne.jpeg" download class="download" aria-label="Download photo: Buddhist teacher in golden robes and a ceremonial crown, seated on a carved throne">Download photo</a>
+      </figure>
 
-    <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=80"
-         alt="Traditional architecture">
+      <figure>
+        <img src="assets/images/framed-portrait-with-prayer.jpeg" alt="Framed portrait of a Buddhist teacher in maroon and gold robes, with a Tibetan-script prayer below" width="473" height="648" loading="lazy">
+        <a href="assets/images/framed-portrait-with-prayer.jpeg" download class="download" aria-label="Download photo: Framed portrait of a Buddhist teacher in maroon and gold robes, with a Tibetan-script prayer below">Download photo</a>
+      </figure>
 
-    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80"
-         alt="Beautiful mountain scenery">
-
-    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80"
-         alt="Nature and landscape">
-
-    <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=80"
-         alt="Natural scenery">
-
-    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80"
-         alt="Mountain landscape">
+      <figure>
+        <img src="assets/images/portrait-blue-background.jpeg" alt="Portrait of a Buddhist teacher in maroon and gold robes, seated against a blue background" width="468" height="655" loading="lazy">
+        <a href="assets/images/portrait-blue-background.jpeg" download class="download" aria-label="Download photo: Portrait of a Buddhist teacher in maroon and gold robes, seated against a blue background">Download photo</a>
+      </figure>
+    </div>
   </div>
 </section>
 
 <!-- CONTACT -->
-<section id="contact" class="activities contact">
-  <div class="section-title">
-    <h2>Contact Me</h2>
-    <p>Stay connected</p>
+<section id="contact" class="tinted contact">
+  <div class="split">
+    <div>
+      <h2>Contact Me</h2>
+      <p class="lede">Stay connected</p>
+    </div>
+    <div>
+      <p>Thank you for visiting my website.</p>
+      <p>For enquiries and communication, please get in touch.</p>
+
+      <!-- Replace with your actual email address -->
+      <a href="mailto:YOUR-EMAIL@example.com" class="btn">
+        Send Email
+      </a>
+    </div>
   </div>
-
-  <p>Thank you for visiting my website.</p>
-  <p>For enquiries and communication, please get in touch.</p>
-
-  <!-- Replace with your actual email address -->
-  <a href="mailto:YOUR-EMAIL@example.com" class="btn">
-    Send Email
-  </a>
 </section>
 
+</main>
+
 <footer>
-  <p>
-    © <span id="year"></span>
-    <span>Chophel Drukpa</span>.
-    All Rights Reserved.
-  </p>
+  <p>© <span id="year">2026</span> Chophel Drukpa. All Rights Reserved.</p>
   <p>Designed with love and respect for Bhutanese culture.</p>
 </footer>
 
 <script>
-function toggleMenu() {
-  document.getElementById("navbar").classList.toggle("active");
+const nav = document.getElementById("navbar");
+const menuButton = document.querySelector(".menu-btn");
+
+function setMenu(open) {
+  nav.classList.toggle("active", open);
+  menuButton.setAttribute("aria-expanded", open);
 }
 
-function closeMenu() {
-  document.getElementById("navbar").classList.remove("active");
+menuButton.addEventListener("click", () => setMenu(!nav.classList.contains("active")));
+nav.addEventListener("click", () => setMenu(false));
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && nav.classList.contains("active")) {
+    setMenu(false);
+    menuButton.focus();
+  }
+});
+
+// Search and class filter for the resource list
+const search = document.getElementById("find");
+const classButtons = document.querySelectorAll(".classes button");
+const groups = document.querySelectorAll(".resource-group");
+const count = document.querySelector(".count");
+let chosenClass = "";
+
+function filterResources() {
+  const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
+  let shown = 0;
+
+  groups.forEach(group => {
+    const heading = group.querySelector("h3").textContent;
+    let inGroup = 0;
+
+    group.querySelectorAll("li").forEach(item => {
+      const details = item.querySelector(".file-meta").textContent.split(" · ");
+      const text = (heading + " " + item.querySelector(".file-info").textContent).toLowerCase();
+      const match = (!chosenClass || details.includes(chosenClass)) && words.every(word => text.includes(word));
+      item.hidden = !match;
+      if (match) inGroup++;
+    });
+
+    group.hidden = inGroup === 0;
+    shown += inGroup;
+  });
+
+  count.textContent = shown
+    ? shown + (shown === 1 ? " document" : " documents")
+    : "No documents match. Try another word, or choose All.";
 }
 
-document.getElementById("year").textContent =
-  new Date().getFullYear();
+search.addEventListener("input", filterResources);
+classButtons.forEach(button => button.addEventListener("click", () => {
+  chosenClass = button.dataset.class;
+  classButtons.forEach(other => other.setAttribute("aria-pressed", other === button));
+  filterResources();
+}));
+document.querySelector(".finder").hidden = false;
+filterResources();
+
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 
 </body>
 </html>
-
-How to publish your website
-1. Open your GitHub index.html file.
-2. Select all existing text and delete it.
-3. Copy and paste the complete code above.
-4. Click Commit changes at the top-right.
-5. Open your repository's Settings.
-6. Select Pages from the left menu.
-7. Under Build and deployment, select:
-   - Source: Deploy from a branch
-   - Branch: main
-   - Folder: / (root)
-8. Click Save.
-Important: To use Chopheldrukpa.com, configure your custom domain in GitHub Pages and update your domain's DNS records as required.
-
-I have used sample photographs and an example email address. You can replace them with your own photographs and contact details.
-
-Next step: Would you like me to review your live website after you publish it tomorrow?
-🌐Review my published websiteTap to set up
-
-complete code for chophel drukpa, educator, teaching  activities contact
-Here is a redesigned, complete website for Chophel Drukpa – Educator. It focuses on education, teaching, classroom activities, educational resources and professional contact.
-
-The design uses Bhutanese-inspired maroon, gold and white colours. It is responsive for mobile phones and computers.
-Complete website code – index.html
-Copy everything below and replace the existing content in your GitHub index.html file.
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Chophel Drukpa | Educator</title>
-
-<meta name="description" content="Chophel Drukpa, Educator. Explore teaching, learning activities, educational resources and classroom practices.">
-
-<style>
-:root {
-  --maroon: #722d35;
-  --gold: #d7ad55;
-  --cream: #fffaf1;
-  --dark: #292929;
-  --white: #ffffff;
-<a href=“downloads.html”>Download Centre</a>
-
-
-  
-
-
