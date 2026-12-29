@@ -9,13 +9,11 @@ Personal and professional website of Chophel, covering education, teaching resou
 | Path | Contents |
 | --- | --- |
 | `index.html` | The whole website: page, styles and script |
-| `downloads.html` | Sends old links to the Teaching Resources section |
 | `assets/images/` | Photos shown in the gallery |
 | `documents/bhutan-history/` | Bhutan history and civics questions, tests and exam paper |
 | `documents/world-history/` | World history questions and tests |
 | `documents/project-work/` | Presentations on assessment and project work |
 | `documents/nyendro-practice/` | Prayer and practice guides |
-| `documents/community/` | Community association policy (not listed on the site) |
 
 ## Downloads
 
